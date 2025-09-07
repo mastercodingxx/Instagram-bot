@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vrindavan GC</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #1e1e2f, #4b134f);
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    .board {
+      text-align: center;
+      color: #fff;
+      padding: 30px 50px;
+      border: 3px solid #fff;
+      border-radius: 20px;
+      background: rgba(0, 0, 0, 0.5);
+      box-shadow: 0 0 30px #ff69b4, 0 0 60px #ff1493;
+      animation: glow 2s infinite alternate;
+    }
+
+    .board h1 {
+      font-size: 3rem;
+      margin: 0;
+      text-shadow: 0 0 10px #ffe600, 0 0 20px #ffd700, 0 0 40px #ffa500;
+    }
+
+    .board p {
+      font-size: 1.5rem;
+      margin-top: 10px;
+      color: #ffe6e6;
+    }
+
+    @keyframes glow {
+      from {
+        box-shadow: 0 0 20px #ff69b4;
+      }
+      to {
+        box-shadow: 0 0 40px #ffd700, 0 0 60px #ff69b4;
+      }
+    }
+
+    .flower {
+      position: absolute;
+      font-size: 2rem;
+      animation: float 10s infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(0deg); }
+      100% { transform: translateY(-10vh) rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="flower" style="left:10%;">🌸</div>
+  <div class="flower" style="left:30%;">🌺</div>
+  <div class="flower" style="left:50%;">🌼</div>
+  <div class="flower" style="left:70%;">🌸</div>
+  <div class="flower" style="left:90%;">🌺</div>
+
+  <div class="board">
+    <h1>🌸 Jai Shree Krishna 🌸</h1>
+    <p>Welcome to Vrindavan GC ✨</p>
+    <p>May love, peace & devotion fill your soul 🙏</p>
+  </div>
+</body>
+  </html>
